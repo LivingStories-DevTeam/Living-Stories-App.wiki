@@ -1,7 +1,7 @@
 Meeting report template is shared below.
 
-**Meeting Date:**
-**Meeting Participants**
-**Meeting Duration**
+1. **Meeting Date:**
+2. **Meeting Participants**
+3. **Meeting Duration**
 
-**Meeting Assingments**
+4. **Meeting Assingments**
