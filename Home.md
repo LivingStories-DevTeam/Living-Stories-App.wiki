@@ -38,7 +38,7 @@ Our aim as the development team is to excel in the following areas:
 
 - An up-to-date git repository will be maintained to accurately reflect the project's status.
 
-### Group Members: ###
+### Group Members ###
 
 * SANAN EMİNLİ
 * ALİ HAKAN ÖZEN
