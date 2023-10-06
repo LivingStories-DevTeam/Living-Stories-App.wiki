@@ -26,7 +26,7 @@ Our aim as the development team is to excel in the following areas:
 
 - Three key milestones (1st, 2nd, and final) will include presentations, crucial checkpoints in the project's progress.
 
-- Teams will have additional specific milestones to track their progress, discussed during weekly meetings.
+- Team will have additional specific milestones to track progress, discussed during weekly meetings.
 
 - Expected milestones will fall around the 5th and 10th week, with the final milestone at the end of the project.
 
@@ -34,11 +34,9 @@ Our aim as the development team is to excel in the following areas:
 
 - Weekly discussions will focus on project-related issues, influencing decisions that shape interactions.
 
-- Teams are expected to provide updates on project development progress, highlighting individual contributions and overall project status.
+- Project development progress updates will be given, highlighting individual contributions and overall project status.
 
-- Utilize tools supporting the software development process for planning and tracking projects.
-
-- Maintaining an up-to-date git repository that accurately reflects the project's status is crucial.
+- An up-to-date git repository will be maintained to accurately reflect the project's status.
 
 ### Group Members: ###
 
