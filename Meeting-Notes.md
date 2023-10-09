@@ -7,6 +7,7 @@ Meeting notes are essential for keeping track of discussions, decisions, and act
 - Cansel
 - Erhan
 - Salih
+- Omar
 
 ## Agenda
 1. Get to know each other!
