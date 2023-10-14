@@ -1,4 +1,4 @@
-
+A. Project Charter Creation <br><br>
 B. Requirement Gathering <br><br>
 C. Wireframing/Prototyping <br><br>
 D. UI/UX Development<br><br>
