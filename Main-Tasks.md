@@ -1,8 +1,8 @@
 
 B. Requirement Gathering <br><br>
 C. Wireframing/Prototyping <br><br>
-D. App Design <br><br>
-E. Code Development <br><br>
+D. UI/UX Development<br><br>
+E. Backend Development <br><br>
 F. Unit Testing <br><br>
 G. User Acceptance Testing (UAT) <br>
 > Can be done with an actual user of the app or when seperate domains of the project deliver product to one another. 
