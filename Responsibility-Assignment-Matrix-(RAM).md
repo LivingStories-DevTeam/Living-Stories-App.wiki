@@ -4,7 +4,7 @@
 | B. Requirement Gathering | R | R | R | R | R | R | R |
 | C. Wireframing/Prototyping | C | C | C | C | C | R | C |
 | D. UI/UX Development | C | R | I | I | I | I | R |
-| E. Backend Code Development | C | I | R | R | R | I | I |
+| E. Backend Development | C | I | R | R | R | I | I |
 | F. Unit Testing | I | I | R | R | R | I | I |
 | G. UAT | R | R | R | R | R | A | R |
 | H. Documentation Creation | R | R | R | R | R | R | R |
