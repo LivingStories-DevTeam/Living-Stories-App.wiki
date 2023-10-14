@@ -1,5 +1,3 @@
-## Main Tasks/Responsibilities
-
 A. Project Charter Creation <br>
 B. Requirement Gathering <br>
 C. Wireframing/Prototyping <br>
