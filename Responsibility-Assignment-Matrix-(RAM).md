@@ -1,5 +1,3 @@
-## Responsibility Assignment Matrix (RAM)
-
 | **Tasks/Responsibilities** | **Sanan Eminli** | **Ali Hakan Özen** | **Cansel Uzun** | **Burak Koçak** | **Salih Yavuz** | **Erhan Yaşar** | **Omar Ghamrawi** |
 |--------------------------|------|--------|-----|-----|-----|-----|-----|
 | A. Project Charter Creation | A | C | C | C | C | C | C |
