@@ -1,5 +1,3 @@
-# Living History WebApp and Mobile Project
-
 Welcome to the Living History WebApp and Mobile Project repository. This collaborative endeavor expands on a previously developed web application, integrating a mobile component and additional features.
 
 ## Group Members
@@ -12,7 +10,7 @@ Welcome to the Living History WebApp and Mobile Project repository. This collabo
 * Erhan Yaşar
 * Omar Ghamrawi
 
-## Main Tasks/Responsibilities:
+## Main Tasks/Responsibilities
 
 A. Project Charter Creation <br>
 B. Requirement Gathering <br>
@@ -27,7 +25,7 @@ J. Deployment <br>
 K. Feedback Collection <br>
 L. Maintenance & Bug Fixes <br>
 
-## Responsibility Assignment Matrix (RAM):
+## Responsibility Assignment Matrix (RAM)
 
 | **Tasks/Responsibilities** | **Sanan Eminli** | **Ali Hakan Özen** | **Cansel Uzun** | **Burak Koçak** | **Salih Yavuz** | **Erhan Yaşar** | **Omar Ghamrawi** |
 |--------------------------|------|--------|-----|-----|-----|-----|-----|
@@ -44,7 +42,7 @@ L. Maintenance & Bug Fixes <br>
 | K. Feedback Collection | A | R | C | C | A | C | A |
 | L. Maintenance & Bug Fixes | A | C | A | R | C | C | C |
 
-### Legend:
+### Legend
 - **R (Responsible)**: The person who performs the task.
 - **A (Accountable)**: The person who has the final authority or ownership.
 - **C (Consulted)**: Those whose input is needed before a decision or action.
