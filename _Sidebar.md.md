@@ -1,6 +1,6 @@
 - [🏠 Home](Home)
   - [Group Members](Home)
-  - [Communication Plan](Home)
+  - [🗣️ Communication Plan](Communication Plan)
 - [Main Tasks](Main-Tasks)
 - [Responsibility Assignment Matrix (RAM)](Responsibility-Assignment-Matrix-(RAM))
 - [🗒️ Meeting Notes](Meeting-Notes)
