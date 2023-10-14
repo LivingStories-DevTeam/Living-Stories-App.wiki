@@ -1,6 +1,4 @@
-Meeting notes are essential for keeping track of discussions, decisions, and action items. They are reviewed and updated regularly for effective project management.
-
-# 02/10/2023 Pre-Kickoff Meeting
+# Meeting 1
 
 ## Participants
 - Sanan
