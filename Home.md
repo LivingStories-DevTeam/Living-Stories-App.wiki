@@ -1,10 +1,8 @@
 # Living History WebApp and Mobile Project
 
-## Overview
-
 Welcome to the Living History WebApp and Mobile Project repository. This collaborative endeavor expands on a previously developed web application, integrating a mobile component and additional features.
 
-### Group Members ###
+## Group Members
 
 * Sanan Eminli
 * Ali Hakan Özen
