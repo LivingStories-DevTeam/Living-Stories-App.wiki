@@ -42,7 +42,7 @@ L. Maintenance & Bug Fixes <br>
 | K. Feedback Collection | A | R | C | C | A | C | A |
 | L. Maintenance & Bug Fixes | A | C | A | R | C | C | C |
 
-### Legend
+**Legend**
 - **R (Responsible)**: The person who performs the task.
 - **A (Accountable)**: The person who has the final authority or ownership.
 - **C (Consulted)**: Those whose input is needed before a decision or action.
