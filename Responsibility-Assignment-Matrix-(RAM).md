@@ -1,17 +1,16 @@
 | **Tasks/Responsibilities** | **Sanan Eminli** | **Ali Hakan Özen** | **Cansel Uzun** | **Burak Koçak** | **Salih Yavuz** | **Erhan Yaşar** | **Omar Ghamrawi** |
 |--------------------------|------|--------|-----|-----|-----|-----|-----|
-| A. Project Charter Creation | A | C | C | C | C | C | C |
-| B. Requirement Gathering | R | A | C | C | I | C | A |
-| C. Wireframing/Prototyping | C | A | R | C | I | C | C |
-| D. App Design | C | A | C | C | I | C | I |
-| E. Code Development | C | C | A | C | C | I | C |
-| F. Unit Testing | C | I | A | R | I | I | C |
-| G. System & Integration Testing | C | C | C | A | C | C | R |
-| H. UAT | R | C | C | A | A | C | C |
-| I. Documentation Creation | C | C | C | C | I | A | I |
-| J. Deployment | A | C | R | C | I | C | C |
-| K. Feedback Collection | A | R | C | C | A | C | A |
-| L. Maintenance & Bug Fixes | A | C | A | R | C | C | C |
+| A. Project Charter Creation | R | R | R | R | R | R | R |
+| B. Requirement Gathering | R | R | R | R | R | R | R |
+| C. Wireframing/Prototyping | C | C | C | C | C | R | C |
+| D. UI/UX Development | C | R | I | I | I | I | R |
+| E. Backend Code Development | C | I | R | R | R | I | I |
+| F. Unit Testing | I | I | R | R | R | I | I |
+| G. UAT | R | R | R | R | R | A | R |
+| H. Documentation Creation | R | R | R | R | R | R | R |
+| I. Deployment | - | - | - | - | - | - | - |
+| J. Feedback Collection | R | R | R | R | R | R | R |
+| K. Maintenance & Bug Fixes | R | R | R | R | R | R | R |
 
 **Legend**
 - **R (Responsible)**: The person who performs the task.
