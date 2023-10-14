@@ -1,5 +1,5 @@
 - [🏠 Home](Home)
-  - [Main Tasks/Responsibilities](Main-Tasks/Responsibilities)
+  - [Main Tasks](Main-Tasks)
   - [Responsibility Assignment Matrix (RAM)](Responsibility-Assignment-Matrix-(RAM))
 - [🗒️ Meeting Notes](Meeting-Notes)
   - [Meeting Notes Template](Meeting-Notes-Template)
