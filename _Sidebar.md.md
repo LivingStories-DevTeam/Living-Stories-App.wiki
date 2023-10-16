@@ -6,7 +6,6 @@
 - [Requirements](Requirements)
 - [Mock-Ups](Mock-Ups)
 - [🗒️ Meeting Notes](Meeting-Notes)
-  - [Meeting Notes Template](Meeting-Notes-Template)
-  - [Meeting 1](Meeting-1)
+
 
 
