@@ -6,6 +6,7 @@
 - [🗒️ Requirements](Requirements)
 - [📱 Mock-Ups](Mock-Ups)
 - [✍️ Meeting Notes](Meeting-Notes)
+- [💻 Java Code Standards (Review Todo)](Java-Code-Standards-(Review-Todo))
 
 
 
