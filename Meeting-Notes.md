@@ -1,4 +1,7 @@
 These notes encapsulate vital discussions, decisions, and action items. It's through these documented insights that technical nuances, assigned tasks, feedback processes, lingering issues, and notable progress updates are illuminated. Our intention in providing this documentation is to guarantee clarity, sustain alignment, chart responsibilities, and offer a valuable reference for subsequent consultations or evaluations, all aimed at fostering heightened collaboration and productivity.
 
 * [Meeting Notes Template](https://github.com/SWE574-G3/Living-Stories-App/wiki/Meeting-Notes-Template)
+## General Meetings
 * [Meeting 1 Notes](https://github.com/SWE574-G3/Living-Stories-App/wiki/Meeting-1)
+## Back End Meetings
+* [Meeting 1 Notes](https://github.com/SWE574-G3/Living-Stories-App/wiki/Back-End-Meeting-1)
