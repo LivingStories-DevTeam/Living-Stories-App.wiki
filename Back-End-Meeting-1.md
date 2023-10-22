@@ -1,5 +1,3 @@
-# Back End Meeting #1
-
 ## Details
 📅 Date: 21/10/2023
 
