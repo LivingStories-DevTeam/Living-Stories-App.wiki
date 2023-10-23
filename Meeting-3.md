@@ -11,12 +11,12 @@
 
 👥 Attendees:
 
-✔︎ Sanan Eminli
-✔︎ Ali Hakan Özen
-✔︎ Cansel Uzun
-✔︎ Burak Koçak
-✔︎ Salih Yavuz
-✔︎ Erhan Yaşar
+✔︎ Sanan Eminli<br>
+✔︎ Ali Hakan Özen<br>
+✔︎ Cansel Uzun<br>
+✔︎ Burak Koçak<br>
+✔︎ Salih Yavuz<br>
+✔︎ Erhan Yaşar<br>
 ✔︎ Omar Ghamrawi
 
 
