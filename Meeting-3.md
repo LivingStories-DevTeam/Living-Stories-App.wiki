@@ -38,7 +38,7 @@
 |:---:|:---:|:---:|:---:|:---:|
 |3|Will be researching on data analysis for clustering to implement on flask using pandas, scikit libraries. Explore ways of pulling and manuplating data coming from backend.|Cansel|30.10.2023|:---:|
 |:---:|:---:|:---:|:---:|:---:|
-|4|Will be researching on CI/CD process of the app. Will share weekly notes on wiki|Erhan|23.10.2023|[Meeting Notes 3](https://github.com/SWE574-G3/Living-Stories-App/issues/16)|
+|4|Will be researching on CI/CD process of the app. Will share weekly notes on wiki|Erhan|23.10.2023|[Issue 16](https://github.com/SWE574-G3/Living-Stories-App/issues/16)|
 
 
 
