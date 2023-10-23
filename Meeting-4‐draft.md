@@ -43,5 +43,6 @@
 | 5   | Decide on recommendation engine and backend data communication | Cansel,Salih,Burak | 30.10.2023 |----------------------  |
 | 6   | Add timstamp to stories | Salih,Burak | 30.10.2023 |----------------------  |
 | 7   | Refactor backend code to satify our needs | Salih,Burak | 30.10.2023 |----------------------  |
+| 8   | Add milestones for the project as a whole | Cansel | 30.10.2023 |----------------------  |
 
 
