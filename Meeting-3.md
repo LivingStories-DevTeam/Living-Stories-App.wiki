@@ -31,7 +31,7 @@
 
 ## Action Items
 | \# | Details | Assignee(s) | Due | Issue |
-|:---:|:---:|:---:|:---:|:---:|
+|   |   |   |   |   |
 | 1 | Will be working on getting a mobile app up and running on the app's curent state | Sanan-Omar-Ali Hakan | 23.10.2023 | [Issue 22](https://github.com/SWE574-G3/Living-Stories-App/issues/22),[Issue 21](https://github.com/SWE574-G3/Living-Stories-App/issues/21) |
 |:---:|:---:|:---:|:---:|:---:|
 |2|Will be researching on implementation of activity stream|Burak-Salih|23.10.2023|:---:|
