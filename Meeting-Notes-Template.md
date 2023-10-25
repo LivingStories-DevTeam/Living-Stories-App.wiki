@@ -1,5 +1,3 @@
-# Meeting \#
-
 ## Details
 📅 Date: DD/MM/YYYY
 
