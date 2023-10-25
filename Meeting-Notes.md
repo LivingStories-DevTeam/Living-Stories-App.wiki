@@ -9,3 +9,5 @@ These notes encapsulate vital discussions, decisions, and action items. It's thr
 * [Meeting 5 Notes](https://github.com/SWE574-G3/Living-Stories-App/wiki/General-Meeting-5)
 ## Back End Meetings
 * [Meeting 1 Notes](https://github.com/SWE574-G3/Living-Stories-App/wiki/Back-End-Meeting-1)
+## Front End Meetings
+* [Meeting 1 Notes](https://github.com/SWE574-G3/Living-Stories-App/wiki/Front-End-Meeting-1)
