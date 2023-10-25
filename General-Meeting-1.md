@@ -9,12 +9,12 @@
 
 👥 Attendees:
 
-✔︎ Senan Eminli<br>
-✔︎ Cansel Uzun<br>
-✔︎ Burak Kocak<br>
-✔︎ Omar Ghamrawi<br>
-✔︎ Salih Yavuz<br>
-✖︎ Ali Hakan Özen
+✔︎ Senan<br>
+✔︎ Cansel<br>
+✔︎ Burak<br>
+✔︎ Omar<br>
+✔︎ Salih<br>
+✖︎ Ali Hakan
 
 ## Agenda
 1. Get to know each other!
