@@ -2,8 +2,10 @@ These notes encapsulate vital discussions, decisions, and action items. It's thr
 
 * [Meeting Notes Template](https://github.com/SWE574-G3/Living-Stories-App/wiki/Meeting-Notes-Template)
 ## General Meetings
-* [Meeting 1 Notes](https://github.com/SWE574-G3/Living-Stories-App/wiki/Meeting-1)
-* [Meeting 2 Notes](https://github.com/SWE574-G3/Living-Stories-App/wiki/Meeting-2)
-* [Meeting 3 Notes](https://github.com/SWE574-G3/Living-Stories-App/wiki/Meeting-3)
+* [Meeting 1 Notes](https://github.com/SWE574-G3/Living-Stories-App/wiki/General-Meeting-1)
+* [Meeting 2 Notes](https://github.com/SWE574-G3/Living-Stories-App/wiki/General-Meeting-2)
+* [Meeting 3 Notes](https://github.com/SWE574-G3/Living-Stories-App/wiki/General-Meeting-3)
+* [Meeting 4 Notes](https://github.com/SWE574-G3/Living-Stories-App/wiki/General-Meeting-4)
+* [Meeting 5 Notes](https://github.com/SWE574-G3/Living-Stories-App/wiki/General-Meeting-5)
 ## Back End Meetings
 * [Meeting 1 Notes](https://github.com/SWE574-G3/Living-Stories-App/wiki/Back-End-Meeting-1)
