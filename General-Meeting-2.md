@@ -1,5 +1,3 @@
-# Meeting 2 \#
-
 ## Details
 📅 Date: 09/10/2023
 
@@ -7,17 +5,17 @@
 
 🕐 Duration: 21.00 - 22.00
 
-📝 Note Taker: Erhan Yaşar
+📝 Note Taker: Erhan
 
 👥 Attendees:
 
-✔︎ Sanan Eminli<br>
-✔︎ Ali Hakan Özen<br>
-✔︎ Cansel Uzun<br>
-✔︎ Burak Koçak<br>
-✔︎ Salih Yavuz<br>
-✔︎ Erhan Yaşar<br>
-✔︎ Omar Ghamrawi
+✔︎ Sanan<br>
+✔︎ Ali Hakan<br>
+✔︎ Cansel<br>
+✔︎ Burak<br>
+✔︎ Salih<br>
+✔︎ Erhan<br>
+✔︎ Omar
 
 
 ## Agenda
