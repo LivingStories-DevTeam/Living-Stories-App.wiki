@@ -1,4 +1,4 @@
-| **Tasks/Responsibilities** | **Sanan Eminli** | **Ali Hakan Özen** | **Cansel Uzun** | **Burak Koçak** | **Salih Yavuz** | **Erhan Yaşar** | **Omar Ghamrawi** |
+| **Tasks/Responsibilities** | **Sanan** | **Ali Hakan** | **Cansel** | **Burak** | **Salih** | **Erhan** | **Omar** |
 |--------------------------|------|--------|-----|-----|-----|-----|-----|
 | A. Project Charter Creation | R | R | R | R | R | R | R |
 | B. Requirement Gathering | R | R | R | R | R | R | R |
