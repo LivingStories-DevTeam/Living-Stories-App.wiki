@@ -1,4 +1,4 @@
-
+## Details
 📅 Date: 25/10/2023
 
 📍 Location: Discord 
