@@ -23,6 +23,8 @@
 - 1.1.18 The users shall be able to create stories using photos taken from their mobile device.
 - 1.1.19 The users shall be able to use their mobile device location to pin a story.
 - 1.1.20 The users shall be able to view a timeline of stories sorted by story start date, with a vertical design that includes a story card featuring like, comment, title, user, and location details.
+- 1.1.21 The users shall be able to view actions related to their stories and followers in the "activity stream".
+- 1.1.22 The users shall be able to view stories associated with a specific place, sorted by the start date.
 
 ### 1.2 System Requirements
 - 1.2.1 The home page shall display four user stories.
@@ -49,3 +51,4 @@
 
 ## 2. Non-Functional Requirements
 - 2.1 The password should be at least eight characters.
+
