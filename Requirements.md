@@ -14,17 +14,16 @@
 - 1.1.9 The users shall be able to filter by location.
 - 1.1.10 The users shall be able to filter by the start date.
 - 1.1.11 The users shall be able to filter by the end date.
-- 1.1.12 The users shall be able to follow other users and receive updates about their activities through activity streams.
+- 1.1.12 The users shall be able to follow other users.
 - 1.1.13 The users shall receive story or user recommendations based on their activity and interests.
 - 1.1.14 The users shall be able to find and view stories based on their current geolocation.
-- 1.1.15 The users shall have an "activity stream" that updates according to the activities of the followed accounts.
-- 1.1.16 The users shall be able to search and find stories within a specific geographical radius.
-- 1.1.17 The users shall be able to see stories nearby their current location.
-- 1.1.18 The users shall be able to create stories using photos taken from their mobile device.
-- 1.1.19 The users shall be able to use their mobile device location to pin a story.
-- 1.1.20 The users shall be able to view a timeline of stories sorted by story start date, with a vertical design that includes a story card featuring like, comment, title, user, and location details.
-- 1.1.21 The users shall be able to view actions related to their stories and followers in the "activity stream".
-- 1.1.22 The users shall be able to view stories associated with a specific place, sorted by the start date.
+- 1.1.15 The users shall be able to search and find stories within a specific geographical radius.
+- 1.1.16 The users shall be able to see stories nearby their current location.
+- 1.1.17 The users shall be able to create stories using photos taken from their mobile device.
+- 1.1.18 The users shall be able to use their mobile device location to pin a story.
+- 1.1.19 The users shall be able to view a timeline of stories sorted by story start date, with a vertical design that includes a story card featuring like, comment, title, user, and location details.
+- 1.1.20 The users shall be able to view actions related to their stories and followers in the "activity stream".
+- 1.1.21 The users shall be able to view stories associated with a specific place, sorted by the start date.
 
 ### 1.2 System Requirements
 - 1.2.1 The home page shall display four user stories.
