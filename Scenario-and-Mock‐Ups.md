@@ -1,4 +1,4 @@
-Here are scenario the mock-up desings for our Living Memories application.
+Here are scenarios and mock-up designs for our Living Stories application.
 
 ### Log In Screen
 Rauf Eminov is a person who likes to share his living experience. He downloaded the living stories application and open it.<br>
