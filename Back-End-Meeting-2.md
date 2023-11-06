@@ -11,44 +11,21 @@
 
 ✔︎ Burak<br>
 ✔︎ Salih<br>
-✖︎ John Doe
+✔︎ Sanan<br>
+✖︎ Cansel
 
 ## Agenda
-1. 
-2.
-3.
+1. Activity Stream implementation
 
 ## Discussion
-1. 
-2.
-3.
+1. Discussed on the issues that are required for activity stream
+2. Established a plan and distributed the workload
+3. 
 
 ## Action Items
 | \# | Details | Assignee(s) | Due | Issue |
 |:---:|:---:|:---:|:---:|:---:|
-| 1 | Create/Research/Do ... | Jane Doe, John Doe | DD/MM @ [Time] | #link |
+| 1 | Renewed the activity stream design implemented activity stream entity | Burak, Salih | 01/11 @ [23:59] | #64|
+| 2 | Identify codes related to activities in the back end | Burak, Salih | 01/11 @ [23:59] | #65|
+| 3 | Create an activity table to record activities as they are performed | Burak, Salih | 01/11 @ [23:59] | #66|
 
-
-
-
-
-
-
-
-
--- Renewed the activity stream design implemented Activity stream Entity
-
--- Disscussed on the issues that are required for activity stream
-
--- Established a plan and distributed the workload
-
--- Disscussed around the Reccomendation Engine
-
-Outcomes:
-Iusses: #64 #65 #66
-Commits: 4bf19f3 (to activity stream Branch)
-
-Participants:
-Yavus Salih
-Burak Kocak
-Senan Eminli
