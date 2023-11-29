@@ -19,4 +19,4 @@ These notes encapsulate vital discussions, decisions, and action items. It's thr
 * [Meeting 1 Notes](https://github.com/SWE574-G3/Living-Stories-App/wiki/Front-End-Meeting-1)
 * [Meeting 2 Notes](https://github.com/SWE574-G3/Living-Stories-App/wiki/Front-End-Meeting-2)
 ## Mobile Development Meetings
-[Meeting 1 Notes](https://github.com/SWE574-G3/Living-Stories-App/wiki/Mobile-Meeting-1)
+* [Meeting 1 Notes](https://github.com/SWE574-G3/Living-Stories-App/wiki/Mobile-Meeting-1)
