@@ -1,4 +1,4 @@
-*These are draft requirements which have not been finalized yet!*
+*These are draft requirements which have not been finalized yet!*  :question:   Why are these draft at this stage?
 
 ## 1. Functional Requirements
 
