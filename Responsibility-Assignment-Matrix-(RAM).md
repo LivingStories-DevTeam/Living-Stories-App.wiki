@@ -3,7 +3,7 @@
 | A. Project Charter Creation | R | R | R | R | R | R | R |
 | B. Requirement Gathering | R | R | R | R | R | R | R |
 | C. Wireframing/MockUps | A | I | C | I | I | R | C |
-| D. UI/UX Development | C | R | I | I | I | I | R |
+| D. UI/UX Development | R | R | I | I | I | I | R |
 | E. Backend Development | C | I | R | R | R | I | I |
 | F. Unit Testing | I | I | R | R | R | I | I |
 | G. UAT | R | R | R | R | R | A | R |
