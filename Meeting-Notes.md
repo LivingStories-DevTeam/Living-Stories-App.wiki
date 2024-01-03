@@ -12,6 +12,7 @@ These notes encapsulate vital discussions, decisions, and action items. It's thr
 * [Meeting 8 Notes](https://github.com/SWE574-G3/Living-Stories-App/wiki/General-Meeting-8)
 * [Meeting 9 Notes](https://github.com/SWE574-G3/Living-Stories-App/wiki/General-Meeting-9)
 * [Meeting 10 Notes](https://github.com/SWE574-G3/Living-Stories-App/wiki/General-Meeting-10)
+* [Meeting 11 Notes](https://github.com/SWE574-G3/Living-Stories-App/wiki/General-Meeting-11)
 
 ## Back End Development Meetings
 * [Meeting 1 Notes](https://github.com/SWE574-G3/Living-Stories-App/wiki/Back-End-Meeting-1)
